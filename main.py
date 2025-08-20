@@ -6,9 +6,9 @@ from typing import List, Optional, Tuple
 DATE_FMT = "%Y-%m-%d"
 TIME_FMT = "%H:%M"
 
-# ------------------------------
+# -----------------------------
 # Database Layer
-# ------------------------------
+# -----------------------------
 
 def init_db(db_path):
     with sqlite3.connect(db_path) as conn:
