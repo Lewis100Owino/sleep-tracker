@@ -1,0 +1,11 @@
+[tool.flet]
+module_name = "main"
+app_name = "Lewis Sleep Application"
+app_description = "Track sleep habits and dreams"
+org_name = "Lewis"
+package_name = "com.lewis.sleeptracker"
+compile_app = true
+compile_packages = true
+cleanup_on_compile = true
+split_per_abi = true
+icon = "assets/icon.png"
